@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ct a milli</title>
+</head>
+<body>
+    <p>Add 1 every 300ms</p>
+    <span id="viewbox">0</span>
+    <br>
+    <button id="start">Go</button>
+
+    
+    <script>
+        let viewbox = document.getElementById("viewbox");
+        let startbutton = document.getElementById("start");
+
+        startbutton.addEventListener('click', () => {
+            let counter = Number(viewbox.innerText);
+            setInterval(() => {
+                counter += 1;
+                viewbox.textContent = String(counter);
+            }, 300)
+        })
+    </script>
+</body>
+</html>
